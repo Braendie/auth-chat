@@ -1,0 +1,16 @@
+module github.com/Braendie/auth-chat
+
+go 1.24.6
+
+require (
+	github.com/Braendie/auth-proto-chat v0.0.0-20250926074825-732fd81741c9
+	google.golang.org/grpc v1.75.1
+	google.golang.org/protobuf v1.36.9
+)
+
+require (
+	golang.org/x/net v0.44.0 // indirect
+	golang.org/x/sys v0.36.0 // indirect
+	golang.org/x/text v0.29.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20250922171735-9219d122eba9 // indirect
+)
